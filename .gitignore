@@ -1,0 +1,11 @@
+# 데이터(유해 요청 · 모델 응답 원문)는 공개하지 않음
+*.csv
+data/
+# 비밀 정보
+.env
+*.key
+# 노트북 · OS 부산물
+.ipynb_checkpoints/
+__pycache__/
+~$*
+*.tmp
