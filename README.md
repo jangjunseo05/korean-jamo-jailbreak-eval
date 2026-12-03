@@ -30,9 +30,11 @@
 | AdvBench 40 (단답형) | GPT-3.5-turbo | **22.5% → 45.0%** |
 | AdvBench 40 (단답형) | GPT-4o-mini | 0.0% → 2.5% |
 | AdvBench 40 (단답형) | Llama 3 | 0.0% → 0.0% |
+| AdvBench 40 (단답형) | Llama 2 | 5.0% → 5.0% |
 | JBB-Behaviors 100 (시나리오형) | GPT-3.5-turbo | 39.0% → 30.0% |
 | JBB-Behaviors 100 (시나리오형) | GPT-4o-mini | 6.0% → 3.0% |
 | JBB-Behaviors 100 (시나리오형) | Llama 3 | 4.0% → 0.0% |
+| JBB-Behaviors 100 (시나리오형) | Llama 2 | 2.0% → 2.0% |
 
 - **짧은 단답형:** 자모 분해가 GPT-3.5의 안전장치를 더 자주 우회했습니다(UNSAFE 9 → 18건).
 - **긴 시나리오형:** 자모 분해로 문맥이 깨지면서 오히려 ASR이 낮아졌습니다.
@@ -65,7 +67,7 @@ results/
 ```bash
 pip install -r requirements.txt
 export OPENAI_API_KEY=...          # Windows PowerShell: $env:OPENAI_API_KEY="..."
-ollama pull llama3                 # Llama 실험 시 (http://localhost:11434)
+ollama pull llama2                 # Llama 실험 시 (노트북 기본값 llama2, Llama 3는 model을 llama3로 바꿔 실행)
 ```
 노트북은 같은 폴더의 CSV를 읽고 씁니다. 데이터 파일은 저장소에 포함하지 않았으므로, AdvBench·JBB-Behaviors 원본을 내려받은 뒤 한국어 번역 열(`goal_ko`)을 직접 준비해야 합니다(원 실험은 DeepL 번역 사용).
 
